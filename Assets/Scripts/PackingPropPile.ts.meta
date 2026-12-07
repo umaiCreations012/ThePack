@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/87242546-3dbb-4c46-bd79-e516c46093fd>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 3ded2aff-9204-403a-bf3e-f7ebe623aad7
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 3ded2aff-9204-403a-bf3e-f7ebe623aad7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> dafe1059-8632-492f-a6eb-df955ccb40e5
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/dafe1059-8632-492f-a6eb-df955ccb40e5>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d2858044-5b0c-475d-ae73-69c3b1803cf8
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bag1Root: false
+    bag2Root: false
+    cameraObject: false
+    floorY: false
+    propMaterial: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - propMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      bag1Root: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      bag2Root: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      floorY: !<float> 0.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Asset.Material propMaterial {"hint":"Material cloned for every prop part (lit PBR, base colour driven by script)"}'
+    - '// @input SceneObject cameraObject {"hint":"Main camera object (name tags face it)"}'
+    - '// @input SceneObject bag1Root {"hint":"Group containing the four Zone_B1_* objects"}'
+    - '// @input SceneObject bag2Root {"hint":"Group containing the four Zone_B2_* objects"}'
+    - '// @input float floorY {"hint":"Floor height in cm (eye is 0). Plan default -95"}'

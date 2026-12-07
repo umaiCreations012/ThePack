@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/67ef6148-1329-4c0b-89e3-82bca5a67eda>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 7336bd38-4e91-4e35-8684-d7507e975bb2
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 7336bd38-4e91-4e35-8684-d7507e975bb2
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0568af53-d04e-489c-b27a-5174b4275722
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0568af53-d04e-489c-b27a-5174b4275722>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: f765bdcc-dc66-45ff-aed0-eaa119d6e5d3
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    titleText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - titleText: Packing list setup
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string titleText = "Packing list setup" {"hint":"Panel title text"}'

@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/e6dcb7ad-6cef-402f-88ec-28eaf9ad89a7>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 2169642b-4a43-486e-866a-8ebc6c4b6735
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 2169642b-4a43-486e-866a-8ebc6c4b6735
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 228d339f-9e19-45b4-a605-469e2cba54cb
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/228d339f-9e19-45b4-a605-469e2cba54cb>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: cba53146-de9b-4052-ad11-9af6a8f52856
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    volume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - volume: !<float> 1.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float volume = 1 {"hint":"Playback volume for all sound effects (0-1)", "widget":"slider", "min":0, "max":1, "step":0.05}'

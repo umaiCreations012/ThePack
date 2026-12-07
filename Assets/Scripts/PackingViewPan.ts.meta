@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/1182ce4f-80ee-479e-83d7-c7df5e6f8874>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> edef42cb-5f9b-4847-9071-d4fd68db076d
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> edef42cb-5f9b-4847-9071-d4fd68db076d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 108edbda-42cd-41e5-867f-2da6bdfccc0f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/108edbda-42cd-41e5-867f-2da6bdfccc0f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 10b19071-b2b2-4a4b-a780-f8013f693a5c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    enableViewPan: false
+    framePreviewViewer: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - enableViewPan: true
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      framePreviewViewer: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input bool enableViewPan = true {"hint":"Tick to enable the view pan (scripted head turn for videos). Untick if it does not behave in your preview."}'
+    - '// @input SceneObject cameraObject {"hint":"Main camera object: gives the pivot (eye) and the heading. Optional, falls back to the origin"}'
+    - '// @input bool framePreviewViewer = true {"hint":"Editor preview only: at lens start, place the layout relative to where the preview viewer stands, so the framing (and text size) is the same from any preview start position. No effect on glasses"}'

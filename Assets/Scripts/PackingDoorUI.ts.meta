@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/b69af1fb-6cbd-449d-ac4e-5361f118a19d>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 7772179f-8947-4708-90c6-cf3f810f3ebe
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 7772179f-8947-4708-90c6-cf3f810f3ebe
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 618149ae-9ded-417e-a6b1-df76aec1bf54
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/618149ae-9ded-417e-a6b1-df76aec1bf54>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: b247271e-1088-432d-a2e4-5be77606fcc4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    leavingLabel: false
+    passportLabel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - leavingLabel: "I'm leaving"
+      passportLabel: "I've got my passport"
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input string leavingLabel = \"I'm leaving\" {\"hint\":\"Label of the leaving button\"}"
+    - "// @input string passportLabel = \"I've got my passport\" {\"hint\":\"Label of the passport button\"}"

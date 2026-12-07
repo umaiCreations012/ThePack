@@ -1,0 +1,74 @@
+- !<AssetImportMetadata/a02df974-0f6a-4436-8dc4-4dbdbd759727>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> f280f7db-edae-497a-89fb-4b070fb19d07
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> f280f7db-edae-497a-89fb-4b070fb19d07
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 35379397-92e9-494c-834d-04a081da1e11
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/35379397-92e9-494c-834d-04a081da1e11>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 86b73fdc-298e-48c9-b5b1-e044c043870a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bag1Root: false
+    bag2Root: false
+    faintAlpha: false
+    glowSeconds: false
+    leftFrontColor: false
+    mainColor: false
+    pulseSeconds: false
+    rightFrontColor: false
+    shownAlpha: false
+    topLidColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - bag1Root: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      bag2Root: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      faintAlpha: 0.250000
+      shownAlpha: 0.600000
+      pulseSeconds: 1.500000
+      glowSeconds: 0.800000
+      leftFrontColor: !<Vec4> {x: 0.100000, y: 0.800000, z: 0.750000, w: 1.000000}
+      rightFrontColor: !<Vec4> {x: 1.000000, y: 0.700000, z: 0.150000, w: 1.000000}
+      mainColor: !<Vec4> {x: 1.000000, y: 0.450000, z: 0.400000, w: 1.000000}
+      topLidColor: !<Vec4> {x: 0.650000, y: 0.450000, z: 1.000000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject bag1Root {"hint":"Group containing Bag1, FloorMarker1 and the four Zone_B1_* objects"}'
+    - '// @input SceneObject bag2Root {"hint":"Group for bag 2 (may start disabled)"}'
+    - '// @input float faintAlpha = 0.25 {"hint":"Alpha of zones in faint mode"}'
+    - '// @input float shownAlpha = 0.6 {"hint":"Alpha of zones in shown mode"}'
+    - '// @input float pulseSeconds = 1.5 {"hint":"Duration of the pulse effect in seconds"}'
+    - '// @input float glowSeconds = 0.8 {"hint":"Duration of the glow fade in seconds"}'
+    - '// @input vec4 leftFrontColor = {0.1,0.8,0.75,1} {"hint":"Left front pocket colour", "widget":"color"}'
+    - '// @input vec4 rightFrontColor = {1,0.7,0.15,1} {"hint":"Right front pocket colour", "widget":"color"}'
+    - '// @input vec4 mainColor = {1,0.45,0.4,1} {"hint":"Main compartment colour", "widget":"color"}'
+    - '// @input vec4 topLidColor = {0.65,0.45,1,1} {"hint":"Top lid colour", "widget":"color"}'

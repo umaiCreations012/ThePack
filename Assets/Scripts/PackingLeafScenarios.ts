@@ -1,0 +1,74 @@
+import {scenariosIndex} from "Leaf.lspkg/Scenarios/decorator/ScenarioIndexDecorator"
+import {ScenarioMetadata} from "Leaf.lspkg/Scenarios/scenario/ScenarioMetadata"
+import {PackingRecordsZoneScenario} from "./PackingRecordsZoneScenario"
+import {PackingPulseScenario} from "./PackingPulseScenario"
+import {PackingQuestionnaireScenario} from "./PackingQuestionnaireScenario"
+import {PackingDoorCheckScenario} from "./PackingDoorCheckScenario"
+import {PackingSecondBagScenario} from "./PackingSecondBagScenario"
+import {PackingFeedbackScenario} from "./PackingFeedbackScenario"
+import {PackingRepackScenario} from "./PackingRepackScenario"
+import {PackingLabelsFullnessScenario} from "./PackingLabelsFullnessScenario"
+import {PackingRemindersScenario} from "./PackingRemindersScenario"
+import {PackingZoneContentsScenario} from "./PackingZoneContentsScenario"
+import {PackingDoorStartScenario} from "./PackingDoorStartScenario"
+import {PackingSmokeScenario} from "./PackingSmokeScenario"
+import {PackingX1TripTypesScenario} from "./PackingX1TripTypesScenario"
+import {PackingX2DaysScenario} from "./PackingX2DaysScenario"
+import {PackingX3FlightDetailsScenario} from "./PackingX3FlightDetailsScenario"
+import {PackingX4ProgressScenario} from "./PackingX4ProgressScenario"
+import {PackingX5DeferralScenario} from "./PackingX5DeferralScenario"
+import {PackingX6PassportScenario} from "./PackingX6PassportScenario"
+import {PackingX7RepackBagsScenario} from "./PackingX7RepackBagsScenario"
+import {PackingX8RemoveBagScenario} from "./PackingX8RemoveBagScenario"
+import {PackingX9CapacityScenario} from "./PackingX9CapacityScenario"
+import {PackingX10ZonePopupScenario} from "./PackingX10ZonePopupScenario"
+import {PackingX11ZoneVisibilityScenario} from "./PackingX11ZoneVisibilityScenario"
+import {PackingX12DoorDwellScenario} from "./PackingX12DoorDwellScenario"
+import {PackingX13FeedbackScenario} from "./PackingX13FeedbackScenario"
+import {PackingX14CollapseScenario} from "./PackingX14CollapseScenario"
+import {PackingX15PropPickScenario} from "./PackingX15PropPickScenario"
+import {PackingX16PropPackScenario} from "./PackingX16PropPackScenario"
+import {PackingX17PropRepackReturnScenario} from "./PackingX17PropRepackReturnScenario"
+import {PackingX18PropPileScenario} from "./PackingX18PropPileScenario"
+import {PackingX19ViewPanScenario} from "./PackingX19ViewPanScenario"
+import {PackingX20LayoutInViewScenario} from "./PackingX20LayoutInViewScenario"
+import {PackingDemoTourScenario} from "./PackingDemoTourScenario"
+@component
+export class PackingLeafIndex extends BaseScriptComponent {
+  @scenariosIndex
+  static scenariosIndex: ScenarioMetadata[] = [
+    {id: "packing-c1-records-zone", typename: PackingRecordsZoneScenario.getTypeName()},
+    {id: "packing-c2-pulse", typename: PackingPulseScenario.getTypeName()},
+    {id: "packing-c3-questionnaire", typename: PackingQuestionnaireScenario.getTypeName()},
+    {id: "packing-c4-door-check", typename: PackingDoorCheckScenario.getTypeName()},
+    {id: "packing-c5-second-bag", typename: PackingSecondBagScenario.getTypeName()},
+    {id: "packing-c6-feedback", typename: PackingFeedbackScenario.getTypeName()},
+    {id: "packing-c7-repack", typename: PackingRepackScenario.getTypeName()},
+    {id: "packing-c8-labels-fullness", typename: PackingLabelsFullnessScenario.getTypeName()},
+    {id: "packing-c9-reminders", typename: PackingRemindersScenario.getTypeName()},
+    {id: "packing-c10-zone-contents", typename: PackingZoneContentsScenario.getTypeName()},
+    {id: "packing-c11-door-start", typename: PackingDoorStartScenario.getTypeName()},
+    {id: "packing-c12-smoke", typename: PackingSmokeScenario.getTypeName()},
+    {id: "packing-x1-trip-types", typename: PackingX1TripTypesScenario.getTypeName()},
+    {id: "packing-x2-days", typename: PackingX2DaysScenario.getTypeName()},
+    {id: "packing-x3-flight-details", typename: PackingX3FlightDetailsScenario.getTypeName()},
+    {id: "packing-x4-progress", typename: PackingX4ProgressScenario.getTypeName()},
+    {id: "packing-x5-deferral", typename: PackingX5DeferralScenario.getTypeName()},
+    {id: "packing-x6-passport", typename: PackingX6PassportScenario.getTypeName()},
+    {id: "packing-x7-repack-bags", typename: PackingX7RepackBagsScenario.getTypeName()},
+    {id: "packing-x8-remove-bag", typename: PackingX8RemoveBagScenario.getTypeName()},
+    {id: "packing-x9-capacity", typename: PackingX9CapacityScenario.getTypeName()},
+    {id: "packing-x10-zone-popup", typename: PackingX10ZonePopupScenario.getTypeName()},
+    {id: "packing-x11-zone-visibility", typename: PackingX11ZoneVisibilityScenario.getTypeName()},
+    {id: "packing-x12-door-dwell", typename: PackingX12DoorDwellScenario.getTypeName()},
+    {id: "packing-x13-feedback", typename: PackingX13FeedbackScenario.getTypeName()},
+    {id: "packing-x14-collapse", typename: PackingX14CollapseScenario.getTypeName()},
+    {id: "packing-x15-prop-pick", typename: PackingX15PropPickScenario.getTypeName()},
+    {id: "packing-x16-prop-pack", typename: PackingX16PropPackScenario.getTypeName()},
+    {id: "packing-x17-prop-repack-return", typename: PackingX17PropRepackReturnScenario.getTypeName()},
+    {id: "packing-x18-prop-pile", typename: PackingX18PropPileScenario.getTypeName()},
+    {id: "packing-x19-view-pan", typename: PackingX19ViewPanScenario.getTypeName()},
+    {id: "packing-x20-layout-in-view", typename: PackingX20LayoutInViewScenario.getTypeName()},
+    {id: "packing-demo-tour", typename: PackingDemoTourScenario.getTypeName()},
+  ]
+}

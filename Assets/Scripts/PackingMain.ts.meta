@@ -1,0 +1,83 @@
+- !<AssetImportMetadata/5ab6543d-3b31-4dea-8f4e-de6f0e6cf119>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d20e470c-91bb-4819-a251-262fd98fa082
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d20e470c-91bb-4819-a251-262fd98fa082
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 3678000b-b112-4412-a69a-ab86a686709b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/3678000b-b112-4412-a69a-ab86a686709b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e72a85fa-17fe-489d-ac04-8f9b6c07f05c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audio: false
+    bagDistance: false
+    bagRoot: false
+    bagUI: false
+    bagView: false
+    doorUI: false
+    floorY: false
+    gaze: false
+    listUI: false
+    propPile: false
+    questionnaireUI: false
+    viewPan: false
+    zoneCapacity: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - questionnaireUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      listUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      bagUI: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      doorUI: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      bagView: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      gaze: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      audio: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+      propPile: !<MappingBased.AssignableType_8> 00000000-0000-0000-0000-000000000000
+      viewPan: !<MappingBased.AssignableType_9> 00000000-0000-0000-0000-000000000000
+      bagRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      floorY: !<float> -95.000000
+      bagDistance: !<float> 90.000000
+      zoneCapacity: !<float> 4.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 questionnaireUI {"hint":"Questionnaire UI module (passive view)"}'
+    - '// @input AssignableType_2 listUI {"hint":"Packing list / progress / trip details / bag controls UI module"}'
+    - '// @input AssignableType_3 bagUI {"hint":"Zone labels, zone contents panel and status toast UI module"}'
+    - "// @input AssignableType_4 doorUI {\"hint\":\"Door check UI module (I'm leaving, passport, result panel)\"}"
+    - '// @input AssignableType_5 bagView {"hint":"Zone overlay view on the bags"}'
+    - '// @input AssignableType_6 gaze {"hint":"Camera-forward gaze tests for door and bag"}'
+    - '// @input AssignableType_7 audio {"hint":"SFX controller"}'
+    - '// @input AssignableType_8 propPile {"hint":"Pile of ten virtual packing props (another way to pick the item you are packing)"}'
+    - "// @input AssignableType_9 viewPan {\"hint\":\"View pan (head-turn effect) on the PanRig; the on-screen 'View pan' button toggles it. Optional\"}"
+    - '// @input SceneObject bagRoot {"hint":"Optional group root of floor markers, bags and zones; moved by floorY / bagDistance when they differ from the plan defaults"}'
+    - '// @input float floorY = -95 {"hint":"Floor height in cm relative to the scene root (eye is 0). Plan default -95"}'
+    - '// @input float bagDistance = 90 {"hint":"Distance of the bag ahead of the user in cm. Plan default 90"}'
+    - '// @input float zoneCapacity = 4 {"hint":"Items in a zone that fill its fullness bar"}'

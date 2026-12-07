@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/14af7387-0524-4db4-b7fa-13ae9977f3fd>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 8620f12f-cba9-4847-9b44-9baffd8a009e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 8620f12f-cba9-4847-9b44-9baffd8a009e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ace029a3-f16f-490f-93b0-3c76d5d93d07
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ace029a3-f16f-490f-93b0-3c76d5d93d07>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: f08e69c7-078f-415c-81d2-a7701ed8e6fc
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bagConeDeg: false
+    bagObject: false
+    cameraObject: false
+    debugLog: false
+    doorConeDeg: false
+    doorDwellSeconds: false
+    doorObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      doorObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      bagObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      doorDwellSeconds: !<float> 1.000000
+      doorConeDeg: !<float> 12.000000
+      bagConeDeg: !<float> 20.000000
+      debugLog: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject cameraObject {"hint":"The main Camera object"}'
+    - '// @input SceneObject doorObject {"hint":"The virtual Door object"}'
+    - '// @input SceneObject bagObject {"hint":"Bag1Root / bag top object"}'
+    - '// @input float doorDwellSeconds = 1 {"hint":"Seconds the user must look at the door before onDoorLook fires"}'
+    - '// @input float doorConeDeg = 12 {"hint":"Door cone half-angle in degrees"}'
+    - '// @input float bagConeDeg = 20 {"hint":"Bag cone half-angle in degrees"}'
+    - '// @input bool debugLog {"hint":"Print debug logs"}'
